@@ -1,3 +1,3 @@
-Welcome to the ritesh wiki!
+# Welcome to the ritesh wiki!
 
 [Discord](https://discord.gg/buYNVFms)
